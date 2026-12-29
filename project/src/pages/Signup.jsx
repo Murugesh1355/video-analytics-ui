@@ -54,7 +54,11 @@ function Signup() {
 
       <div className="bg-white shadow-xl rounded-2xl p-8 w-full max-w-md">
 
-        <h1 className="text-3xl font-bold text-center text-purple-700 mb-2">
+        <h1 className="text-center text-3xl font-bold tracking-wide text-purple-600 mb-1">
+          NexVision AI
+        </h1>
+
+        <h1 className="text-1xl font-bold text-center text-purple-700 mb-2">
           Create Account
         </h1>
 
